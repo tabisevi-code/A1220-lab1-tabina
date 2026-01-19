@@ -1,0 +1,7 @@
+.venv/
+receipts/
+docs/
+__pycache__/
+*.pyc
+
+COMMAND_API_OPENAI.txt
